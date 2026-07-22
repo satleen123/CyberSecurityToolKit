@@ -1,0 +1,5 @@
+No external libraries are required.
+
+Built-in Python Modules:
+- socket
+- threading

@@ -1,0 +1,6 @@
+Cyber Security Toolkit Scan report
+========================================
+Target IP : 192.168.1.21
+Port Range : 1-10000
+
+[+] Port 80 is OPEN --> HTTP
